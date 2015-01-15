@@ -18,3 +18,9 @@ reference link:
 [local|river]
 
 ---
+
+http://www.reddit.com
+
+
+NEWS :100: 
+http://newsoffice.mit.edu
