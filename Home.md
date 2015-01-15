@@ -1,6 +1,15 @@
 Welcome to the Reactor wiki!
 
-http://en.wikipedia.org \
-http://emuch.net/bbs   chem site \
-http://sciencenet.cn \
+1.http://en.wikipedia.org 
+2. http://emuch.net/bbs   chem site \
+3. http://sciencenet.cn \
 
+***
+
+inline link:
+[answers.com](www.answers.com)
+[Github](www.github.com)
+reference link:
+[local|river]
+
+---
